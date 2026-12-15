@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/bsmg/BSIPA-MetadataFileSchema/master/Schema.json",
+  "id": "AgentBridge",
+  "name": "AgentBridge",
+  "author": "namaki",
+  "version": "0.2.0",
+  "description": "Developer tool: lets an automated agent look around, click, press keys and take screenshots through a file queue. Does nothing unless UserData/AgentBridge.json enables it. Never ship it with a mod.",
+  "gameVersion": "1.40.8",
+  "dependsOn": {
+    "BSIPA": "^4.3.0"
+  }
+}

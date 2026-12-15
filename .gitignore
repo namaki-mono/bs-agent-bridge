@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+scripts/.current-game
+scripts/.sandbox/
+scripts/bridge.config.json

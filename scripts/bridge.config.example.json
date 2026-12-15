@@ -1,0 +1,11 @@
+{
+  "defaultGame": "1.40.8",
+  "games": {
+    "1.40.8": "C:\\Path\\To\\Beat Saber 1.40.8",
+    "1.44.1": "C:\\Path\\To\\Beat Saber 1.44.1"
+  },
+  "protect": [
+    "UserData\\MyMod.json",
+    "UserData\\MyMod"
+  ]
+}
