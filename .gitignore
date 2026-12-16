@@ -5,3 +5,13 @@ obj/
 scripts/.current-game
 scripts/.sandbox/
 scripts/bridge.config.json
+
+# Agent-only notes: local, never committed
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/
+DESIGN.md
+PLAN.md
+NOTES.md
+docs/agent/

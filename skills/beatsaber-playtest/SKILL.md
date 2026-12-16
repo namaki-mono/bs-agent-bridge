@@ -82,7 +82,7 @@ $B = '<repo>\scripts\bridge.ps1'
 - **Text before pixels.** `find`, `tree` flags and `log` are cheap and exact. Take a `shot` only when a step needs a visual judgment, and use `width=960` unless you need detail.
 - Screenshots default to 1280 px wide. `find` and `tree` give screen points in full-resolution pixels, so multiply them by the shot's `scale`.
 - Inactive objects are left out by default. Pass `inactive=true` to see them, such as a panel that hasn't opened yet.
-- Many mods have FPFC debug keys. Check the project's agent notes (CLAUDE.md, AGENTS.md or README) and drive them with `key`.
+- Many mods have FPFC debug keys. Check the mod project's notes or README and drive them with `key`.
 - Chain related commands in one shell call, and keep each call short.
 - If a command times out, the game may be loading or frozen. Check with `$B log -Lines 40`.
 
